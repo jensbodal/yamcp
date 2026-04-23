@@ -26,7 +26,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@modelcontextprotocol/inspector": "^0.10.2",
+    "@modelcontextprotocol/inspector": "^0.16.6",
     "@types/node": "^20.17.30",
     "@types/prompts": "^2.4.9",
     "@types/treeify": "^1.0.3",
@@ -49,7 +49,7 @@
     "prompts": "^2.4.2",
     "treeify": "^1.1.0",
     "tsx": "^4.19.3",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "winston": "^3.17.0",
     "zod": "^3.24.2"
   },
